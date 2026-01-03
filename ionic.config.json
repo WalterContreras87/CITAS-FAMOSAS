@@ -1,0 +1,7 @@
+{
+  "name": "citas-taller",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
